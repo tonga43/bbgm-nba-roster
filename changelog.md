@@ -5202,3 +5202,180 @@
 - Yang Hansen (POR): 45 -> 46
 - Ivica Zubac (IND): 54 -> 56
 
+## 2026-11-30
+### Injury updates (13)
+- Steven Adams (HOU): Right Knee
+- Jaylen Clark (MIN): Right Hamstring Strain
+- Zach Edey (MEM): Left Ankle Soreness
+- Josh Hart (NYK): Left Calf
+- Yanic Konan Niederhäuser (LAC): Right Toe Soreness
+- Zach LaVine (SAC): Right Knee Soreness
+- Svi Mykhailiuk (UTA): Left Calf Strain
+- Felix Okpara (WAS): Suspension
+- Kevin Porter Jr. (ORL): Not Injury Related
+- Myles Turner (MIL): Right Knee Sprain
+- Robert Williams (POR): Illness
+- Zion Williamson (NOP): Left Thigh
+- Rocco Zikarsky (MIN): Left Ankle Sprain
+### Returned from injury (5)
+- OG Anunoby (NYK)
+- Jordan Clarkson (NYK)
+- Kyrie Irving (DAL)
+- Miles McBride (NYK)
+- Ja Morant (POR)
+### Rating moves (ovr) (154)
+- Precious Achiuwa (SAC): 50 -> 51
+- Darius Acuff Jr. (SAC): 54 -> 55
+- Jose Alvarado (NYK): 50 -> 51
+- Giannis Antetokounmpo (MIA): 72 -> 73
+- Deni Avdija (POR): 67 -> 66
+- Ace Bailey (UTA): 56 -> 57
+- Mo Bamba (UTA): 53 -> 51
+- Harrison Barnes (SAS): 51 -> 53
+- Scottie Barnes (TOR): 67 -> 69
+- Charles Bassey (GSW): 52 -> 53
+- Saddiq Bey (NOP): 58 -> 57
+- Goga Bitadze (ORL): 46 -> 47
+- Anthony Black (ORL): 60 -> 59
+- Leaky Black (SAC): 47 -> 48
+- Devin Booker (PHX): 63 -> 62
+- Mikal Bridges (NYK): 56 -> 55
+- Miles Bridges (PHX): 60 -> 58
+- Dillon Brooks (PHX): 59 -> 58
+- Mikel Brown Jr. (BKN): 47 -> 46
+- Jalen Brunson (NYK): 63 -> 61
+- Carter Bryant (SAS): 49 -> 51
+- Thomas Bryant (CLE): 50 -> 48
+- Toumani Camara (POR): 61 -> 60
+- Cameron Carr (LAL): 40 -> 39
+- Wendell Carter Jr. (ORL): 58 -> 59
+- Stephon Castle (SAS): 61 -> 62
+- Julian Champagnie (SAS): 62 -> 63
+- Sidy Cissoko (POR): 57 -> 59
+- Nique Clifford (OKC): 44 -> 43
+- Donovan Clingan (POR): 60 -> 61
+- Isaiah Collier (UTA): 46 -> 47
+- John Collins (DET): 55 -> 54
+- Zach Collins (CHI): 49 -> 47
+- Mike Conley (BOS): 50 -> 51
+- Ryan Conwell (MIA): 52 -> 54
+- Stephen Curry (GSW): 65 -> 66
+- Pacôme Dadiet (NYK): 45 -> 46
+- Dyson Daniels (ATL): 64 -> 65
+- RayJ Dennis (ATL): 44 -> 42
+- Mohamed Diawara (NYK): 43 -> 41
+- Ousmane Dieng (MIL): 49 -> 48
+- Luka Dončić (LAL): 72 -> 73
+- Luguentz Dort (ATL): 60 -> 62
+- Ayo Dosunmu (MIN): 65 -> 68
+- Josh Dix (OKC): 40 -> 39
+- Zuby Ejiofor (ATL): 49 -> 52
+- Noa Essengue (CHI): 47 -> 46
+- Tacko Fall (PHI): 34 -> 33
+- Kingston Flemings (ATL): 52 -> 51
+- De'Aaron Fox (SAS): 63 -> 61
+- Darius Garland (LAC): 58 -> 56
+- Keyonte George (UTA): 61 -> 62
+- Paul George (BOS): 62 -> 60
+- Hugo González (BOS): 49 -> 46
+- Jordan Goodwin (PHX): 57 -> 59
+- Draymond Green (GSW): 53 -> 52
+- Jalen Green (PHX): 54 -> 52
+- Josh Green (UTA): 48 -> 50
+- Quentin Grimes (LAL): 59 -> 58
+- Rui Hachimura (LAC): 57 -> 59
+- Tim Hardaway Jr. (MIA): 49 -> 48
+- Elijah Harkless (DET): 45 -> 46
+- Dylan Harper (SAS): 65 -> 66
+- Jaxson Hayes (UTA): 52 -> 50
+- Scoot Henderson (POR): 51 -> 52
+- Taylor Hendricks (MEM): 55 -> 56
+- Tyler Herro (MIL): 62 -> 61
+- Mario Hezonja (CLE): 54 -> 52
+- Jrue Holiday (POR): 63 -> 62
+- Ron Holland (DET): 52 -> 55
+- Al Horford (GSW): 50 -> 49
+- Kevin Huerter (DET): 58 -> 56
+- De'Andre Hunter (SAC): 57 -> 54
+- Bones Hyland (MIN): 56 -> 57
+- Brandon Ingram (LAC): 58 -> 55
+- Trayce Jackson-Davis (TOR): 46 -> 48
+- Sion James (CHA): 47 -> 46
+- Daniss Jenkins (DET): 60 -> 58
+- Ty Jerome (MEM): 61 -> 58
+- Isaiah Joe (DET): 55 -> 58
+- Cameron Johnson (DEN): 61 -> 60
+- Tre Johnson (WAS): 49 -> 47
+- Derrick Jones Jr. (LAC): 55 -> 57
+- Herbert Jones (NOP): 54 -> 52
+- Spencer Jones (DEN): 52 -> 50
+- Tyus Jones (DEN): 46 -> 45
+- Luke Kennard (PHX): 54 -> 53
+- Corey Kispert (ATL): 60 -> 62
+- Jonathan Kuminga (MIN): 60 -> 59
+- Chaz Lanier (DET): 45 -> 44
+- Jake LaRavia (LAL): 57 -> 55
+- Yaxel Lendeborg (GSW): 60 -> 61
+- Damian Lillard (POR): 59 -> 58
+- Lawson Lovering (MEM): 31 -> 30
+- Trey Lyles (MIN): 55 -> 57
+- Sandro Mamukelashvili (LAL): 56 -> 55
+- Jahmai Mashack (MEM): 43 -> 46
+- Jaden McDaniels (MIN): 68 -> 67
+- Bryce McGowens (NOP): 44 -> 45
+- Jordan McLaughlin (SAS): 48 -> 47
+- De'Anthony Melton (GSW): 54 -> 55
+- Sam Merrill (CLE): 55 -> 53
+- Yves Missi (NOP): 49 -> 47
+- Malik Monk (SAC): 43 -> 45
+- Alex Morales (ORL): 41 -> 40
+- Ja Morant (POR): 63 -> 64
+- Trey Murphy III (NOP): 62 -> 64
+- Collin Murray-Boyles (TOR): 56 -> 57
+- Jamal Murray (DEN): 72 -> 71
+- Keegan Murray (SAC): 54 -> 51
+- Kris Murray (MEM): 53 -> 56
+- Jusuf Nurkić (UTA): 46 -> 49
+- Gary Payton II (GSW): 47 -> 46
+- Darryn Peterson (UTA): 57 -> 56
+- Mason Plumlee (SAC): 33 -> 32
+- Brandin Podziemski (GSW): 60 -> 61
+- Jordan Poole (NOP): 56 -> 57
+- Micah Potter (POR): 48 -> 50
+- Payton Pritchard (BOS): 55 -> 56
+- Olivier-Maxence Prosper (MEM): 51 -> 50
+- Zyon Pullin (MIN): 40 -> 45
+- Neemias Queta (BOS): 58 -> 57
+- Austin Reaves (LAL): 64 -> 65
+- Tarris Reed Jr. (SAS): 46 -> 45
+- Paul Reed (DET): 59 -> 60
+- Naz Reid (CHA): 52 -> 51
+- Will Richard (GSW): 52 -> 53
+- Domantas Sabonis (SAC): 61 -> 59
+- Kobe Sanders (LAC): 53 -> 51
+- Gui Santos (GSW): 52 -> 50
+- Baylor Scheierman (BOS): 54 -> 55
+- Dennis Schröder (CHA): 48 -> 47
+- Brice Sensabaugh (UTA): 51 -> 52
+- Collin Sexton (LAL): 51 -> 52
+- Landry Shamet (NYK): 58 -> 57
+- Emanuel Sharp (SAC): 42 -> 44
+- Javon Small (MEM): 54 -> 51
+- Cam Spencer (MEM): 60 -> 59
+- Julian Strawther (DEN): 46 -> 47
+- Max Strus (LAC): 56 -> 57
+- Klay Thompson (MIA): 57 -> 58
+- Gary Trent Jr. (MIL): 48 -> 47
+- Myles Turner (MIL): 55 -> 53
+- Gabe Vincent (SAC): 36 -> 38
+- Nikola Vučević (ORL): 47 -> 46
+- Keaton Wagler (LAC): 50 -> 48
+- Franz Wagner (ORL): 63 -> 64
+- Trendon Watford (NOP): 52 -> 54
+- Peyton Watson (CLE): 54 -> 52
+- Jaylen Wells (MEM): 60 -> 61
+- Brandon Williams (GSW): 51 -> 50
+- Cody Williams (MIN): 39 -> 37
+- Jaylin Williams (OKC): 50 -> 49
+- James Wiseman (NYK): 45 -> 47
+
